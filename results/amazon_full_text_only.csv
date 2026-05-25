@@ -1,0 +1,4 @@
+dataset,setting,scenario,model,k,users_evaluated,recall,precision,ndcg
+Amazon-Electronics,full_11958,normal,text_only_tfidf50k,10,109007,0.1037,0.0104,0.0843
+Amazon-Electronics,full_11958,cold_start_500_items,text_only_tfidf50k,10,6394,0.0288,0.0029,0.0168
+Amazon-Electronics,full_11958,missing_text_30pct,text_only_tfidf50k,10,109007,0.0695,0.0069,0.0585

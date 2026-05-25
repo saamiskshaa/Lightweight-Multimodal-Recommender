@@ -1,0 +1,4 @@
+dataset,setting,scenario,model,alpha_text,k,users_evaluated,recall,precision,ndcg
+Amazon-Electronics,subset_1997,normal,weighted_late_fusion,0.3,10,12976,0.3947,0.0395,0.2553
+Amazon-Electronics,subset_1997,normal,weighted_late_fusion,0.5,10,12976,0.3863,0.0386,0.2564
+Amazon-Electronics,subset_1997,normal,weighted_late_fusion,0.7,10,12976,0.3837,0.0384,0.3164

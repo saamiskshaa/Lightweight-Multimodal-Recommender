@@ -1,0 +1,7 @@
+dataset,setting,scenario,model,k,users_evaluated,recall,precision,ndcg
+Amazon-Electronics,subset_1997,normal,image_only_mobilenetv2,10,12976,0.1087,0.0109,0.0853
+Amazon-Electronics,subset_1997,normal,text_only_svd256,10,12976,0.3389,0.0339,0.3178
+Amazon-Electronics,subset_1997,normal,early_fusion_concat512,10,12976,0.3868,0.0387,0.3198
+Amazon-Electronics,subset_1997,missing_text_30pct,early_fusion_concat512,10,12976,0.3526,0.0353,0.3017
+Amazon-Electronics,subset_1997,cold_start_200_items,text_only_svd256,10,1111,0.1062,0.0106,0.0737
+Amazon-Electronics,subset_1997,cold_start_200_items,early_fusion_concat512,10,1111,0.1224,0.0122,0.0877
